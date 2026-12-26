@@ -1,9 +1,18 @@
 # Fuji Odyssey
 
+A Unity WebGL adventure game bridged to a React + Vite console with ERC-1155 POAP minting on the **Avalanche Fuji Testnet**.
+
+## Tech Stack
+
+- **Game Simulation:** Unity WebGL, C# (`WebGLBridge.jslib`)
+- **Frontend Console:** React 19, Vite, Tailwind CSS, `react-unity-webgl`, `ethers.js`
+- **Backend Session Store:** Node.js, Express (optional in-memory session store)
+- **Smart Contracts:** Solidity (ERC-1155 POAP), Hardhat, Avalanche Fuji Testnet
+
 ## Project Architecture
 
-```
-hush-odyssey/
+```text
+fuji-odyssey/
 ├── blockchain/                # THE LEDGER
 │   ├── contracts/             # GenesisProtocol.sol (ERC-1155 POAP contract)
 │   └── hardhat.config.js      # Avalanche Fuji RPC + Chain ID config
@@ -28,11 +37,11 @@ hush-odyssey/
 
 | Field          | Value                                  |
 |----------------|----------------------------------------|
-| Network Name   | Avalanche Fuji Testnet                           |
-| Chain ID       | 43113                                            |
-| RPC URL        | https://api.avax-test.network/ext/bc/C/rpc       |
-| Currency       | AVAX                                             |
-| Contract       | 0x9488b1eBb608fAF04FE0764b198c742A9839Fe7b        |
+| Network Name   | Avalanche Fuji Testnet                 |
+| Chain ID       | 43113                                  |
+| RPC URL        | https://api.avax-test.network/ext/bc/C/rpc |
+| Currency       | AVAX                                   |
+| Contract       | 0x9488b1eBb608fAF04FE0764b198c742A9839Fe7b |
 
 ## Quick Start
 
@@ -61,3 +70,6 @@ node server.js     # (optional — frontend degrades gracefully without it)
 3. Deposit all gems at the Genesis Altar
 4. MetaMask prompts to sign the POAP mint on Avalanche Fuji Testnet
 5. POAP is archived forever on the blockchain
+
+## License
+MIT — see [LICENSE](./LICENSE).
